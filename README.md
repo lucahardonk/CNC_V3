@@ -4,7 +4,7 @@ My second CNC: a larger kit machine (QueenBee Pro style) that I assembled and wi
 
 ![Type: Personal project](https://img.shields.io/badge/Type-Personal%20project-blue)
 ![Status: Working prototype](https://img.shields.io/badge/Status-Working%20prototype-orange)
-![Category: Embedded](https://img.shields.io/badge/Category-Embedded-purple)
+![Category: Robotics](https://img.shields.io/badge/Category-Robotics-red)
 ![GRBL 1.1h](https://img.shields.io/badge/GRBL-1.1h-lightgrey)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
@@ -29,7 +29,7 @@ My second CNC: a larger kit machine (QueenBee Pro style) that I assembled and wi
 <a id="project-description"></a>
 ## 🎯 Project Description
 
-CNC V3 is the upgrade of my self-made [CNC V2](https://github.com/lucahardonk/CNC_V2). I wanted a **bigger, more professional machine** that could at least **cut through metal** and that was **spacious enough to make mobile robot chassis**.
+CNC V3 is the upgrade of my self-made [CNC V2](https://github.com/lucahardonk/CNC_V2). I wanted a **bigger, more professional machine** that could at least **cut through light metal** and that was **spacious enough to make mobile robot chassis**.
 
 This time I bought a **kit**, but I still did **all the assembly and wiring**. It was cool to see the similarities with my own build. However, this machine suffered, and still suffers, a lot from **electromagnetic interference (EMI) on the long cables**, so I rebuilt the electronic control part a couple of times (see the [Engineering Spotlight](#technology)).
 
@@ -66,7 +66,7 @@ There are two independent ways to drive the machine. They are used **one at a ti
 
 ### 🔍 Engineering Spotlight: Fighting EMI on long cables
 
-**Why it mattered:** on a machine this size the motor and switch cables are long, and the noise they pick up showed up as **false triggers** and as **missed (or added) steps**, so the tool drifted from the intended path.
+**Why it mattered:** on a machine this size the motor and limit switch cables are long, and the noise they pick up showed up as **false triggers** and as **missed (or added) steps**, so the tool drifted from the intended path.
 
 **Implementation:** I attacked it in stages:
 1. **Opto-isolated** all the inputs that gave false triggers: the door and the limit switches. The false alarms stopped, but missed steps continued.
@@ -141,17 +141,17 @@ For wireless control, flash the bridge following [`firmware/esp32_wireless_bridg
 
 *A large board clamped on the bed, showing the working area.*
 
-![The CNC milling the Hardonk Industries sign in green foam](media/cutting_sign_foam.jpg)
+![The CNC milling the Hardonk Industries sign in wood](media/cutting_sign_wood.jpg)
 
-*Cutting the "Hardonk Industries" sign in foam.*
+*Cutting the "Hardonk Industries" sign in wood.*
 
-![The finished green Hardonk Industries sign standing in a room](media/sign_foam_finished.jpg)
+![The finished Hardonk Industries wood sign standing in a room](media/sign_wood_finished.jpg)
 
-*The finished foam sign.*
+*The finished wood sign.*
 
-![HH logo carved in relief on a light panel](media/hh_logo.jpg)
+![HI (Hardonk Industries) logo carved on a light panel](media/hi_logo.jpg)
 
-*The HH logo carved in relief.*
+*The HI logo carved.*
 
 <a id="hardware"></a>
 ## 🧩 Hardware and Components
